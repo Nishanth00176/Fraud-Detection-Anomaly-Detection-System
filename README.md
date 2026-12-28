@@ -13,3 +13,5 @@ Open `analysis.ipynb` in Jupyter with the working directory set to this reposito
 - `analysis_model.py` — reproducible logistic regression and metrics
 
 The split is randomized with seed 42. Scaling is fitted on training rows only. The threshold is 0.5. Results are educational and should not be used for consequential decisions.
+
+The notebook also evaluates an amount-only anomaly score using a threshold calibrated on normal training rows.
